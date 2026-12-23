@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  - Copyright (c) 2025 Rusher Development LLC. All Rights Reserved.
+  -
+  - Unauthorized copying of this file, via any medium is strictly prohibited, proprietary, and confidential.
+  -->
+
+<svg id="uuid-c4d2502e-9124-45da-82f6-a2d479ff1386" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+    <line x1="28.37" y1="7.23" x2="10.7" y2="24.77" fill="none" stroke="#00ff00" stroke-miterlimit="10" stroke-width="5"/>
+    <line x1="10.7" y1="21.26" x2="3.63" y2="14.25" fill="none" stroke="#00ff00" stroke-miterlimit="10" stroke-width="5"/>
+</svg>

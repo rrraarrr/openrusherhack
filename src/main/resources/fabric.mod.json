@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "rusherhack",
+	"version": "${version}",
+	"name": "RusherHack",
+	"environment": "client",
+	"mixins": [
+		"mixins.rusherhack-accessors.json",
+		"mixins.rusherhack.json",
+		"mixins.rusherhack-fabric.json"
+	],
+	"accessWidener": "rusherhack.accesswidener",
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "1.21.11",
+		"java": ">=21"
+	},
+	"icon": "icon.png"
+}

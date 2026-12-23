@@ -1,0 +1,87 @@
+plugins {
+	// Loom plugin for obfuscated Minecraft versions (1.21.11 is the last obfuscated release).
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+repositories {
+	exclusiveContent {
+		forRepository {
+			maven {
+				name = "Modrinth"
+				url = "https://api.modrinth.com/maven"
+			}
+		}
+		filter {
+			includeGroup "maven.modrinth"
+		}
+	}
+	maven {
+		name = "Meteor Snapshots"
+		url = "https://maven.meteordev.org/snapshots"
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+
+	// Names used in the development environment: Mojang official (Mojmap) mappings by default.
+	//
+	// NOTE: the ORIGINAL obfuscated jar in libs/ does not start under Mojmap. Allatori turned most of
+	// its class/field/method references into reflective lookups (Class.forName, getDeclaredField, ...)
+	// whose intermediary names are stored as encrypted STRINGS. Loom remaps bytecode references and
+	// the access widener, but not strings, so these lookups fail (ClassNotFoundException:
+	// net.minecraft.class_1297) while Minecraft bootstraps.
+	// To run the original jar in dev anyway, use intermediary names at runtime:
+	//     ./gradlew runClient -PdevMappings=intermediary
+	if (project.findProperty('devMappings') == 'intermediary') {
+		mappings loom.layered() {} // intermediary only
+	} else {
+		mappings loom.officialMojangMappings()
+	}
+
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+	// Optional compatibility dependency (compile-only, matches @Pseudo MixinFluidRenderer).
+	modCompileOnly "maven.modrinth:sodium:mc1.21.11-0.8.15-fabric"
+
+	// Optional Baritone API dependency (compile-only).
+	modCompileOnly "meteordevelopment:baritone:1.21.11-SNAPSHOT"
+
+	// Third-party dependencies originally bundled inside rusherhack.jar (com/github, com/jagrosh, org/newsclub).
+	implementation files("libs/thirdparty.jar")
+	// NOTE: libs/rusherhack.jar is kept only as a backup and is NOT on the classpath so src/main/java compiles cleanly.
+}
+
+loom {
+	accessWidenerPath = file("src/main/resources/rusherhack.accesswidener")
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+}
+
+java {
+	// JDK 21 is used both for compiling and for running the game (runClient).
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(21)
+	}
+
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}

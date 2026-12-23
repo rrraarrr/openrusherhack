@@ -1,0 +1,35 @@
+# Gradle
+.gradle/
+build/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+.settings.xml
+bin/
+out/
+.metadata/
+
+# Fabric Loom
+run/
+remappedSrc/
+
+# Java
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# Backups & archives
+libs/rusherhack.jar
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db

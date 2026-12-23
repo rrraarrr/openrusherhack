@@ -1,0 +1,61 @@
+accessWidener	v2	named
+accessible	class	net/minecraft/client/multiplayer/ClientChunkCache$Storage
+accessible	field	net/minecraft/client/multiplayer/ClientChunkCache$Storage	chunks	Ljava/util/concurrent/atomic/AtomicReferenceArray;
+accessible	class	net/minecraft/world/level/chunk/PalettedContainer$Data
+accessible	field	com/mojang/blaze3d/opengl/GlStateManager	TEXTURES	[Lcom/mojang/blaze3d/opengl/GlStateManager$TextureState;
+accessible	field	com/mojang/blaze3d/opengl/GlStateManager	activeTexture	I
+accessible	method	net/minecraft/client/renderer/rendertype/RenderType	create	(Ljava/lang/String;Lnet/minecraft/client/renderer/rendertype/RenderSetup;)Lnet/minecraft/client/renderer/rendertype/RenderType;
+accessible	class	net/minecraft/data/recipes/packs/VanillaRecipeProvider
+accessible	method	net/minecraft/data/recipes/packs/VanillaRecipeProvider	<init>	(Lnet/minecraft/core/HolderLookup$Provider;Lnet/minecraft/data/recipes/RecipeOutput;)V
+accessible	method	net/minecraft/data/recipes/packs/VanillaRecipeProvider	buildRecipes	()V
+accessible	class	net/minecraft/client/resources/MapTextureManager$MapInstance
+accessible	field	net/minecraft/client/resources/MapTextureManager$MapInstance	texture	Lnet/minecraft/client/renderer/texture/DynamicTexture;
+accessible	field	net/minecraft/client/resources/MapTextureManager$MapInstance	data	Lnet/minecraft/world/level/saveddata/maps/MapItemSavedData;
+accessible	field	net/minecraft/world/item/component/ItemContainerContents	items	Lnet/minecraft/core/NonNullList;
+accessible	class	net/minecraft/client/gui/screens/inventory/MerchantScreen$TradeOfferButton
+accessible	field	net/minecraft/world/inventory/MerchantMenu	RESULT_SLOT	I
+accessible	field	net/minecraft/world/inventory/MerchantMenu	INV_SLOT_START	I
+accessible	field	net/minecraft/world/inventory/MerchantMenu	USE_ROW_SLOT_END	I
+accessible	class	com/mojang/blaze3d/opengl/GlStateManager$TextureState
+accessible	field	com/mojang/blaze3d/systems/RenderSystem	renderThread	Ljava/lang/Thread;
+accessible	field	com/mojang/blaze3d/systems/RenderSystem	shaderLightDirections	Lcom/mojang/blaze3d/buffers/GpuBufferSlice;
+accessible	method	net/minecraft/client/renderer/entity/EntityRenderer	getSkyLightLevel	(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/core/BlockPos;)I
+accessible	method	net/minecraft/client/renderer/entity/EntityRenderer	getBlockLightLevel	(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/core/BlockPos;)I
+accessible	method	net/minecraft/client/renderer/entity/EntityRenderer	shouldShowName	(Lnet/minecraft/world/entity/Entity;D)Z
+accessible	field	net/minecraft/client/renderer/entity/EntityRenderer	shadowRadius	F
+accessible	field	net/minecraft/client/renderer/entity/EntityRenderer	shadowStrength	F
+accessible	field	net/minecraft/client/renderer/entity/EntityRenderDispatcher	equipmentAssets	Lnet/minecraft/client/resources/model/EquipmentAssetManager;
+accessible	method	net/minecraft/world/item/crafting/RecipeManager	fromJson	(Lnet/minecraft/resources/ResourceKey;Lcom/google/gson/JsonObject;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/world/item/crafting/RecipeHolder;
+accessible	field	net/minecraft/client/gui/Gui	CROSSHAIR_ATTACK_INDICATOR_BACKGROUND_SPRITE	Lnet/minecraft/resources/Identifier;
+accessible	field	net/minecraft/client/gui/Gui	CROSSHAIR_ATTACK_INDICATOR_PROGRESS_SPRITE	Lnet/minecraft/resources/Identifier;
+accessible	method	net/minecraft/world/item/Item	getPlayerPOVHitResult	(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/level/ClipContext$Fluid;)Lnet/minecraft/world/phys/BlockHitResult;
+accessible	method	net/minecraft/world/level/block/state/BlockBehaviour	getFluidState	(Lnet/minecraft/world/level/block/state/BlockState;)Lnet/minecraft/world/level/material/FluidState;
+accessible	method	net/minecraft/world/level/block/state/BlockBehaviour	useWithoutItem	(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/phys/BlockHitResult;)Lnet/minecraft/world/InteractionResult;
+accessible	field	net/minecraft/client/gui/components/BossHealthOverlay	BAR_BACKGROUND_SPRITES	[Lnet/minecraft/resources/Identifier;
+accessible	field	net/minecraft/client/gui/components/BossHealthOverlay	BAR_PROGRESS_SPRITES	[Lnet/minecraft/resources/Identifier;
+accessible	field	net/minecraft/client/gui/components/BossHealthOverlay	OVERLAY_BACKGROUND_SPRITES	[Lnet/minecraft/resources/Identifier;
+accessible	field	net/minecraft/client/gui/components/BossHealthOverlay	OVERLAY_PROGRESS_SPRITES	[Lnet/minecraft/resources/Identifier;
+accessible	method	net/minecraft/world/level/storage/loot/LootContext	<init>	(Lnet/minecraft/world/level/storage/loot/LootParams;Lnet/minecraft/util/RandomSource;Lnet/minecraft/core/HolderGetter$Provider;)V
+accessible	field	net/minecraft/client/gui/screens/inventory/AbstractContainerScreen	SLOT_HIGHLIGHT_BACK_SPRITE	Lnet/minecraft/resources/Identifier;
+accessible	method	com/mojang/blaze3d/platform/NativeImage	writeToChannel	(Ljava/nio/channels/WritableByteChannel;)Z
+accessible	method	net/minecraft/world/level/block/CropBlock	getCloneItemStack	(Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Z)Lnet/minecraft/world/item/ItemStack;
+accessible	method	com/mojang/blaze3d/opengl/DirectStateAccess	createFrameBufferObject	()I
+accessible	method	com/mojang/blaze3d/opengl/DirectStateAccess	bindFrameBufferTextures	(IIIII)V
+accessible	method	com/mojang/blaze3d/opengl/DirectStateAccess	blitFrameBuffers	(IIIIIIIIIIII)V
+accessible	method	net/minecraft/client/renderer/RenderPipelines	register	(Lcom/mojang/blaze3d/pipeline/RenderPipeline;)Lcom/mojang/blaze3d/pipeline/RenderPipeline;
+accessible	field	net/minecraft/client/renderer/RenderPipelines	MATRICES_PROJECTION_SNIPPET	Lcom/mojang/blaze3d/pipeline/RenderPipeline$Snippet;
+accessible	field	net/minecraft/client/renderer/RenderPipelines	DEBUG_FILLED_SNIPPET	Lcom/mojang/blaze3d/pipeline/RenderPipeline$Snippet;
+accessible	field	net/minecraft/client/renderer/RenderPipelines	LINES_SNIPPET	Lcom/mojang/blaze3d/pipeline/RenderPipeline$Snippet;
+mutable	field	com/mojang/blaze3d/pipeline/RenderTarget	useDepth	Z
+accessible	class	net/minecraft/client/gui/render/GuiRenderer$Draw
+accessible	class	net/minecraft/client/gui/GuiGraphics$ScissorStack
+accessible	method	net/minecraft/client/gui/GuiGraphics$ScissorStack	<init>	()V
+accessible	class	net/minecraft/client/renderer/ShaderManager$ShaderSourceKey
+accessible	field	com/mojang/blaze3d/opengl/GlRenderPass	uniforms	Ljava/util/HashMap;
+accessible	method	net/minecraft/client/renderer/ShaderManager	createPreprocessor	(Ljava/util/Map;Lnet/minecraft/resources/Identifier;)Lcom/mojang/blaze3d/preprocessor/GlslPreprocessor;
+accessible	field	net/minecraft/client/renderer/feature/ModelFeatureRenderer$Storage	opaqueModelSubmits	Ljava/util/Map;
+accessible	field	net/minecraft/client/renderer/feature/ModelFeatureRenderer$Storage	translucentModelSubmits	Ljava/util/List;
+accessible	field	net/minecraft/client/renderer/OutlineBufferSource	outlineBufferSource	Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;
+accessible	field	net/minecraft/client/renderer/OutlineBufferSource	outlineColor	I
+accessible	field	net/minecraft/client/renderer/rendertype/RenderSetup	textures	Ljava/util/Map;
+accessible	method	net/minecraft/client/renderer/rendertype/RenderSetup$TextureBinding	location	()Lnet/minecraft/resources/Identifier;
