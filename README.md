@@ -33,3 +33,4 @@ Built JARs appear in `build/libs/`.
 - `run/`, `build/`, `.gradle/`, `.idea/`, and backup JARs (`libs/rusherhack.jar`) are excluded via `.gitignore`.
 - `RusherHackAPI.f_0002` is intentionally kept with its original name for reflection compatibility.
 - Runtime lookup helper tables (`LegacyKeyLookup`, `ModernKeyLookup`, `MethodSubscriber*`, `JarEntryHelper`, `NumberSliderItem`) are preserved as-is.
+"# openrusherhack" 
